@@ -72,12 +72,17 @@ class _LoadingScreenState extends State<LoadingScreen> {
             child: AnimatedOpacity(
               opacity: 1.0, // Always visible
               duration: const Duration(seconds: 1),
-              child: SizedBox(
-                height: 120, // Fixed size for the logo
-                width: 120,  // Fixed size for the logo
-                child: Image.asset(
-                  'assets/images/logo2.png', // Ensure the logo is in the assets folder
-                  fit: BoxFit.cover, // Ensure it maintains its aspect ratio
+              child: GestureDetector(
+                onLongPress: () {
+                  Navigator.pushNamed(context, '/zigzag');
+                },
+                child: SizedBox(
+                  height: 120,
+                  width: 120,
+                  child: Image.asset(
+                    'assets/images/logo2.png',
+                    fit: BoxFit.cover,
+                  ),
                 ),
               ),
             ),
