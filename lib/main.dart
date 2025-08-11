@@ -4,6 +4,7 @@ import 'SuperAdmin/SuperAdmin.dart';
 import 'Employee/EmployeeDashboard.dart';
 import 'loading_screen.dart';
 import 'login_screen.dart';
+import 'game/zigzag_game.dart';
 
 void main() {
   runApp(const MyApp());
@@ -24,6 +25,7 @@ class MyApp extends StatelessWidget {
         '/adminDashboard': (context) => const AdminDashboard(),
         '/employeeDashboard': (context) =>  const EmployeeDashboard(),
         '/superAdminDashboard': (context) => const SuperAdminDashboard(),
+        '/zigzag': (context) => const ZigZagGameScreen(),
       },
     );
   }
